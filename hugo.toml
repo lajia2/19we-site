@@ -1,0 +1,36 @@
+baseURL = "https://19we.com/"
+title = "19WE"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 30
+disableHugoGeneratorInject = true
+
+[pagination]
+  pagerSize = 12
+
+[params]
+  description = "Practical game guides, verified against official sources."
+  author = "19WE"
+  brandMark = "19"
+  locale = "en_US"
+  themeColor = "#12304f"
+  ogImage = "/images/og-default.png"
+  gaTrackingID = ""
+  googleSiteVerification = ""
+
+[taxonomies]
+  game = "games"
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[markup.goldmark.renderer]
+  unsafe = true
