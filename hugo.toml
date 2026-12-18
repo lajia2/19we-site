@@ -9,7 +9,7 @@ disableHugoGeneratorInject = true
   pagerSize = 12
 
 [params]
-  description = "Practical game guides, verified against official sources."
+  description = "Launch-window guides for new mobile games: first-day setup, systems, events and official answers, verified against source."
   author = "19WE"
   brandMark = "19"
   locale = "en_US"

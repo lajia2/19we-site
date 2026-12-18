@@ -1,14 +1,14 @@
 {{ define "main" }}
 <div class="home-page">
 
-  {{/* Hero: new indie game decision site */}}
+  {{/* Hero: new mobile game launch-window guides */}}
   <section class="tool-hero">
-    <span class="kicker">New PC indie games, answered</span>
-    <h1>Is it worth your money? Straight answers on the newest PC indie games.</h1>
-    <p>Buy-or-pass breakdowns, first-week starts and the systems that actually matter — verified against official sources, not guesswork.</p>
+    <span class="kicker">New mobile games, first weeks covered</span>
+    <h1>Just launched? Start here, not in an outdated wiki.</h1>
+    <p>First-day setup, systems explained, event deadlines and official answers for mobile games in their first eight weeks — checked against the developer's own words and dated so you know how current it is.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ "/games/" | relURL }}">Browse games</a>
-      <a class="btn" href="{{ "/best/" | relURL }}">Buy-or-pass picks</a>
+      <a class="btn btn-primary" href="{{ "/games/" | relURL }}">Browse new games</a>
+      <a class="btn" href="{{ "/guides/" | relURL }}">All guides</a>
     </div>
   </section>
 
@@ -52,12 +52,12 @@
     </div>
   </section>
 
-  {{/* Buy-or-pass decisions */}}
+  {{/* Launch decisions */}}
   {{- $best := sort (where site.RegularPages "Section" "best") "Date" "desc" -}}
   {{ if $best }}
   <section>
     <div class="block-head">
-      <h2>Buy-or-pass decisions</h2>
+      <h2>Should you start now?</h2>
       <a class="see-all" href="{{ "/best/" | relURL }}">All decision guides &rarr;</a>
     </div>
     <div class="card-grid">
@@ -84,15 +84,15 @@
     <ul class="game-list">
       <li><a href="{{ "/games/" | relURL }}"><span class="game-dot"></span><span class="game-name">Games A&ndash;Z</span></a></li>
       <li><a href="{{ "/guides/" | relURL }}"><span class="game-dot"></span><span class="game-name">Walkthroughs &amp; guides</span></a></li>
-      <li><a href="{{ "/best/" | relURL }}"><span class="game-dot"></span><span class="game-name">Buy-or-pass decisions</span></a></li>
+      <li><a href="{{ "/best/" | relURL }}"><span class="game-dot"></span><span class="game-name">Start-now decisions</span></a></li>
       <li><a href="{{ "/resources/verification-log/" | relURL }}"><span class="game-dot"></span><span class="game-name">Verification log</span></a></li>
     </ul>
   </section>
 
   {{/* Editorial policy */}}
   <section class="widget widget-dark">
-    <h2 class="widget-title">How we cover new releases</h2>
-    <p>Every page answers a real buying or starting question, checked against official sources and dated so you know how current it is. We focus on new PC indie releases with little reliable coverage — not recycled wiki entries.</p>
+    <h2 class="widget-title">How we cover new mobile releases</h2>
+    <p>We cover mobile games in their first eight weeks, when the official notices are fresh and the guides people need do not exist yet. Every page is checked against the developer's own words, dated, and clear about what the developer has not confirmed.</p>
     <a class="widget-link" href="{{ "/resources/about/" | relURL }}">Editorial policy &rarr;</a>
   </section>
 
