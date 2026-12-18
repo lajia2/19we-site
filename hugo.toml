@@ -15,7 +15,7 @@ disableHugoGeneratorInject = true
   locale = "en_US"
   themeColor = "#12304f"
   ogImage = "/images/og-default.png"
-  gaTrackingID = ""
+  gaTrackingID = "G-H5KZL2PDM2"
   googleSiteVerification = ""
 
 [taxonomies]
