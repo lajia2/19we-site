@@ -9,7 +9,8 @@ genre: "Action RPG / Hunting"
 categories: ["Games"]
 layout: single
 author: "19WE"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
+lastmod: 2026-12-22
 platform: "iOS / Android"
 version: "Launch 1.0.x"
 cover: /images/screenshots/mho/1.webp
@@ -57,6 +58,14 @@ The world is **Aesoland**, home to **Radiant Species** corrupted by **Radiantite
 ## Current official notices
 
 The official site lists a Fair Play Policy (29 October), Community Event Rules (30 October), Fair Play Penalty Notice (26 November), Update Notice (27 November) and a Skill Overview for Stylia (7 December). See [Fair Play rules](/guides/monster-hunter-outlanders/fair-play/) and [Stylia's skill overview](/guides/monster-hunter-outlanders/stylia-skill-overview/).
+
+## More guides
+
+- [How to Earn Style Coins](/guides/monster-hunter-outlanders/style-coins/)
+- [Season 1: Molten Sun Start Date](/guides/monster-hunter-outlanders/season-1/)
+- [Yumia: Weapon, Dates & Pull Advice](/guides/monster-hunter-outlanders/yumia/)
+- [Thornwind: Free Buddy & How to Get](/guides/monster-hunter-outlanders/thornwind/)
+- [How to Get Radiant Gems and Craft Apex Weapons](/guides/monster-hunter-outlanders/apex-weapons/)
 
 ## Source note
 

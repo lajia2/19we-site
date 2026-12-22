@@ -8,7 +8,8 @@ game: "Petit Planet"
 genre: "Cozy Life Simulation"
 categories: ["Guides"]
 author: "19WE"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-22
+lastmod: 2026-12-22
 platform: "PC / iOS / Android"
 version: "v1.0 Season of Snowfall"
 tags: ["Farming", "Guide"]
@@ -64,8 +65,8 @@ Once you internalise "hold white, release red", line breaks almost stop, and the
 
 A caught fish has more than one use, and it is worth deciding before you sell:
 
-- **Donating.** The first specimen of a species belongs in the in-game museum's eco tank, which fills the collection and unlocks its display area. Donate first, sell later.
-- **Cooking.** Fish are ingredients at the cooking station, so surplus catches feed the recipe list.
+- **Donating.** The first specimen of a species belongs in the in-game museum's eco tank, which fills the collection and unlocks its display area. Donate first, sell later — see the [Omni-Gallery and Giftarium guide](/guides/petit-planet/museum/).
+- **Cooking.** Fish are ingredients at the cooking station, so surplus catches feed the recipe list. See the [cooking guide](/guides/petit-planet/cooking/) and the [raw-vs-cooked profit breakdown](/guides/petit-planet/best-dishes-to-sell/) before turning a trophy catch into soup.
 - **Selling.** The shop buys fish for in-game money, which makes a fishing trip a steady early income.
 - **Catalogue objectives.** Each species carries its own collection tasks, such as catching a set number or logging a size.
 

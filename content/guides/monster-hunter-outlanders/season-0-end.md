@@ -8,7 +8,8 @@ game: "Monster Hunter Outlanders"
 genre: "Action RPG / Hunting"
 categories: ["Guides"]
 author: "19WE"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
+lastmod: 2026-12-22
 platform: "iOS / Android"
 version: "Launch 1.0.x"
 tags: ["Season", "Checklist"]
@@ -25,7 +26,7 @@ imageCredit: "Screenshot via App Store (Level Infinite / Capcom)"
 
 Do these before 24 December 19:59 UTC:
 
-1. **Season Shop redemption.** Spend Radiant Pieces on Season 0 limited layered armour and Apex weapons. The season shop is where season-only cosmetics live.
+1. **Season Shop redemption.** Spend Radiant Pieces on Season 0 limited layered armour and Apex weapons. The season shop is where season-only cosmetics live; for the permanent Style Crate and Style Coin loop, see [How to Earn Style Coins](/guides/monster-hunter-outlanders/style-coins/).
 2. **Anonymous Commission / season story tasks.** Season-tied commissions reset with the season, so finish the current line.
 3. **Season-limited banner: Stylia.** Her Featured banner ends 24 December at 19:59 UTC — earlier than Freya's, which stays open into January. If you are weighing the two, the [Stylia skill overview](/guides/monster-hunter-outlanders/stylia-skill-overview/) covers what she brings to a team.
 

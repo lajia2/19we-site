@@ -9,7 +9,8 @@ genre: "Cozy Life Simulation"
 categories: ["Games"]
 layout: single
 author: "19WE"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
+lastmod: 2026-12-22
 platform: "PC / iOS / Android"
 version: "v1.0 Season of Snowfall"
 cover: /images/screenshots/petit-planet/1.webp
@@ -66,6 +67,15 @@ Start with the [Travel Pass breakdown](/guides/petit-planet/season-of-snowfall-t
 - [Platforms and the 2027 Switch 2 version](/guides/petit-planet/platforms/)
 - [Terms and systems glossary](/guides/petit-planet/glossary/)
 - [Official scam warning](/guides/petit-planet/scams/)
+
+## More guides
+
+- [Cooking: Ingredients, Proficiency & Batch Cooking](/guides/petit-planet/cooking/)
+- [Best Dishes to Sell: Raw vs Cooked Profit](/guides/petit-planet/best-dishes-to-sell/)
+- [Omni-Gallery Donations & Omni-Vouchers](/guides/petit-planet/museum/)
+- [Fishing: Water Types, Rod & Line Fixes](/guides/petit-planet/fishing/)
+- [Flower Breeding: Crossbreed Pairs & Layout](/guides/petit-planet/flower-breeding/)
+- [Bazaar Jelly: How to Get It and What to Buy](/guides/petit-planet/bazaar-jelly/)
 
 ## Source note
 
