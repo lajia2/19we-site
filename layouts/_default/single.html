@@ -1,4 +1,7 @@
 {{ define "main" }}
+{{- $isEditorial := (eq .Section "guides") -}}
+{{- $byline := .Params.author | default "19WE Editorial Team" -}}
+{{- if eq $byline .Site.Title -}}{{- $byline = "19WE Editorial Team" -}}{{- end -}}
 {{ partial "breadcrumbs.html" . }}
 <article class="article">
   <header class="article-head">
@@ -6,7 +9,7 @@
     <h1>{{ .Title }}</h1>
     <div class="article-meta">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-      {{ with .Params.author }}<span>by {{ . }}</span>{{ end }}
+      {{- if $isEditorial }}<span>by {{ $byline }}</span>{{ end }}
       {{ with .Params.updated }}<span>Updated {{ . }}</span>{{ end }}
     </div>
     {{- if or .Params.lastVerified .Params.platform .Params.version -}}
@@ -24,6 +27,16 @@
   <div class="article-content">
     {{ .Content }}
   </div>
+
+  {{- if $isEditorial }}
+  <aside class="article-author-box" aria-label="About the author">
+    <span class="author-mark" aria-hidden="true">19</span>
+    <div class="author-body">
+      <strong>{{ $byline }}</strong>
+      <p>Independent guide team covering new mobile game launches. Launch-window facts are checked against official announcements and marked with a verification date. <a href="{{ "/resources/editorial-policy/" | relURL }}">How we verify guides</a> &middot; <a href="{{ "/resources/contact/" | relURL }}">Report a correction</a></p>
+    </div>
+  </aside>
+  {{- end }}
 
   {{ with .Params.tags }}
   <div class="article-tags">
