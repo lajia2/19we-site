@@ -8,7 +8,8 @@ game: "Digimon Alysion"
 genre: "Digital Card Game"
 categories: ["Guides"]
 author: "19WE"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
+lastmod: 2026-12-24
 platform: "iOS / Android"
 tags: ["Decks", "Guide"]
 cover: /images/screenshots/digimon-alysion/1.webp
@@ -47,6 +48,8 @@ The app ships six official starter decks, one for each colour. Player databases 
 **One naming conflict to be aware of:** digimoncard.io calls ST-05 "Mugen Black" and ST-06 "Venom Violet", while Card Nexus calls them "Machine Black" and "Venomous Violet". Both databases agree on the six colours and the 50+4 composition; the exact English label shown in your client is the one to trust. The physical ST-25 Rubeusdramon and ST-26 Yukinamon products are a separate release with their own [redemption code](/guides/digimon-alysion/codes/), not extra app starter decks.
 
 If you want a shortcut to the current meta, start from Yellow (ST-03) or Green (ST-04) and then compare their cards against the [Tier 1 decks](/guides/digimon-alysion/tier-list/). That matters more than colour preference, because opening packs for a different colour's missing pieces is the main early-game cost.
+
+**Update (24 December 2026):** Card Nexus reports two additional starter decks in the shop since 23 December 2026 — **ST-07 Gallantmon** and **ST-08 UlforceVeedramon** (120 cards each, 50 main + 4 Digi-Eggs per the physical product; app list not independently verified). The same date brought **[BD-05] BATTLE OF OMNI**, covered with its card list and early deck directions in the [BD-05 guide](/guides/digimon-alysion/bd-05/), and Season 02's new [Recommended Decks feature](/guides/digimon-alysion/season-2/) for browsing other players' lists in-game.
 
 ## Starter vs Entry Decks and Deck Missions
 

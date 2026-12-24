@@ -8,7 +8,8 @@ game: "Digimon Alysion"
 genre: "Digital Card Game"
 categories: ["Guides"]
 author: "19WE"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
+lastmod: 2026-12-24
 platform: "iOS / Android"
 tags: ["Tier List", "Meta"]
 cover: /images/screenshots/digimon-alysion/3.webp
@@ -56,12 +57,25 @@ All three are player or community sources checked on 23 December 2026. They are 
 
 If you find a list under one of these names, use a [deck code](/guides/digimon-alysion/codes/) to load it into the client and check that it still matches the 50-card rule before crafting.
 
+## Season 2 meta and BD-05 (updated 24 December 2026)
+
+The three rankings above describe the **pre-BD-05 meta**: the newest source is digimoncard.io's simulated table checked 23 December 2026, and the two editorial lists are dated 4 and 11 December. On **23 December 2026**, Season 02 and **[BD-05] BATTLE OF OMNI** went live together, so treat the table at the top of this page as a historical baseline rather than a settled Season 2 order.
+
+For a **Season 2 meta** read, two dated sources are available as of 24 December 2026:
+
+- **In-game:** Season 02 added **Recommended Decks → Trending This Season**, showing decks uploaded by Master Rank players with upload dates and the percentage of cards you own. That is the freshest signal of what Masters are playing, explained in the [Season 2 update guide](/guides/digimon-alysion/season-2/).
+- **Player database:** Card Nexus's **Season 1 Master list ranking** (Season 1 ended 23 December 2026; 346 Master lists counted 24 December 2026) puts Yellow WarGreymon first with 61 lists, Black/Red Mega Control at 38 and Green Nidhoggmon at 36. These are **list counts, not win rates**, and they do not include BD-05.
+
+Card Nexus also tracks **190 BD-05 lists with deck codes**, but marks its own nine BD-05 proposals **"Not playtested"** and many community entries **"Rank not confirmed"**. We are therefore not publishing a post-BD-05 tier placement yet. For the new cards and early deck directions, see the [BD-05 card list and deck guide](/guides/digimon-alysion/bd-05/); we will revise the rankings here once post-launch results stabilise.
+
 ## Source note
 
 Tier placements and dates come from Game8's "Best Meta Decks Tier List (December 2026)" (updates 4 Dec and 1 Dec 2026), Digimon Lines' "Digimon Alysion meta" (11 Dec 2026), digimoncard.io's Alysion Tier List (checked 23 Dec 2026), and Bahamut's Day 1 / Day 2 ladder environment threads (community samples, checked 23 Dec 2026). No official Bandai Namco win-rate or tier publication exists for these rankings; where sources conflict, all versions are shown and the in-game results are the final authority.
 
 ## More guides
 
+- [Digimon Alysion BD-05: Card List, BT5 Cards & Deck Guide](/guides/digimon-alysion/bd-05/)
+- [Digimon Alysion Season 2: What Changed & Recommended Decks](/guides/digimon-alysion/season-2/)
 - [Digimon Alysion Decks: Deck Codes, Lists & Starter Decks](/guides/digimon-alysion/decks/)
 - [Digimon Alysion Codes: Deck Codes vs Redemption Codes](/guides/digimon-alysion/codes/)
 - [Digimon Alysion Guides: Rules, Decks & Codes](/games/digimon-alysion/)
