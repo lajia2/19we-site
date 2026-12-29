@@ -8,7 +8,8 @@ game: "Petit Planet"
 genre: "Cozy Life Simulation"
 categories: ["Guides"]
 author: "19WE"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC / iOS / Android"
 version: "v1.0 Season of Snowfall"
 tags: ["Season", "Guide"]
@@ -43,10 +44,32 @@ Any Archiboos left over convert into Footprints. That makes hoarding pointless â
 
 HoYoverse does not state exact Archiboo amounts per Footprint, per Quirky Box, or the full cost of each Keepsake track. Those numbers depend on the live build and should be read in-game rather than taken from a guide.
 
+## How to plan your Archiboo spending before the season ends
+
+Treat Archiboos as a seasonal budget rather than a permanent balance. The reliable income is Daily Footprints plus the one-per-day pass bonus; Quirky Boxes from the Curio Emporium are an optional way to attract more Archiboos and redeem more Keepsakes. HoYoverse does not publish the exact Archiboo yield of a Footprint or a Quirky Box, so the practical planning method is to check your in-game Keepsake track progress first, then decide whether the remaining days of Daily Footprints are enough to reach the Heyu, Medowlyn or Rebella reward you actually want.
+
+{{< figure src="/images/screenshots/petit-planet/7.webp" alt="Petit Planet official winter screenshot showing Neighbors at a snowy hot spring" caption="Season of Snowfall rewards are tied to the winter Seasonal Planet and its Neighbors." >}}
+
+Spend before the redemption window closes rather than waiting for a final-day conversion. Because leftover Archiboos turn into Footprints when the Seasonal Planet drifts away, holding them does not preserve their seasonal value. See [what happens after the season](/guides/petit-planet/after-the-season/) for the full conversion table, and the [Season of Snowfall Travel Pass guide](/guides/petit-planet/season-of-snowfall-travel-pass/) for how the two pass tiers differ.
+
+## Common mistakes when earning Archiboos
+
+1. **Skipping Daily Footprints and assuming you can catch up.** The income is described as daily, and HoYoverse has not published a catch-up mechanism. A late start means fewer Footprint cycles before the 22 February 2027 deadline.
+2. **Buying a pass without counting the days left.** The pass bonus is one additional Archiboo each day, so its value depends on how many daily cycles remain. Check the calendar before committing. The [Travel Pass vs Wonder comparison](/guides/petit-planet/travel-pass-vs-wonder/) explains the two tiers.
+3. **Hoarding Archiboos for a later Keepsake.** Keepsake redemption closes when the Seasonal Planet departs. Unspent Archiboos convert to Footprints, not to Keepsakes.
+
+## FAQ
+
+**Can you still earn Archiboos after the season ends?** No seasonal source is published for the post-season period; the official notice describes leftover Archiboos converting into Footprints when the Seasonal Planet drifts away.
+
+**Do both Travel Pass tiers give the daily bonus?** The official notice states that unlocking either Travel Pass tier gives one additional Snowspring Archiboo each day.
+
+**Are Quirky Boxes the only way to buy extra Archiboos?** Quirky Boxes are the only paid sources named in the Season of Snowfall notice; they are sold in the Curio Emporium.
+
 ## Source note
 
-Checked 18 December 2026 against HoYoverse's official Season of Snowfall Travel Pass notice.
+Checked 18 December 2026 and re-checked 29 December 2026 against HoYoverse's official Season of Snowfall Travel Pass notice. Spending priorities and mistake lists are editorial guidance derived from the published rules; no unpublished yield figures are added.
 
 ## Image credits
 
-Screenshot: Apple App Store, Petit Planet (HoYoverse).
+Screenshots: Apple App Store, Petit Planet (HoYoverse).
