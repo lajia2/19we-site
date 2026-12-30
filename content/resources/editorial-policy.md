@@ -6,7 +6,7 @@ draft: false
 categories: ["Resources"]
 ---
 
-**Last updated:** December 24, 2026
+**Last updated:** December 30, 2026
 
 19WE covers mobile games during their first weeks on the market, when guides are most useful and facts are least stable. This page explains who writes our guides, how launch facts are verified, and how errors get corrected.
 
@@ -41,6 +41,10 @@ We focus on games that released within roughly the last eight weeks. In that win
 ## Corrections
 
 New mobile games change quickly and mistakes happen. If a guide has a wrong date, reward, requirement or mechanic, email [contact@19we.com](mailto:contact@19we.com) with the page URL and the detail. We check the official channel, update the page, and note the change in the [Verification Log](/resources/verification-log/). See [Contact](/resources/contact/) for what to include.
+
+## How We Use Research and Writing Tools
+
+Drafts and source checks may be prepared with the help of research and writing tools, then reviewed by the 19WE Editorial Team against the official sources and community references cited in each guide before publication. Tools do not decide our conclusions, and no page goes live without a factual and readability check. When a guide is revised for a new game version, we state what changed rather than refreshing the date alone.
 
 ## Advertising Independence
 
