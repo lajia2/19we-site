@@ -1,5 +1,5 @@
 ---
-title: "Petit Planet Guides: Luca Arbor and Snowfall"
+title: "Petit Planet Guides & Resources"
 description: "Petit Planet guides for new Planet Tenders: how Luca Arbor grows your planet, neighbors and bonding, Starsea travel, and the Season of Snowfall pass."
 date: 2026-12-18
 draft: false
@@ -18,7 +18,7 @@ coverAlt: "Petit Planet official screenshot of a small floating planet with a ho
 imageCredit: "Screenshot via App Store (HoYoverse)"
 ---
 
-# Petit Planet Guides: Luca Arbor, Neighbors and Season of Snowfall
+# Petit Planet Guides & Resources
 
 **Petit Planet launched worldwide on 4 December 2026 on PC, iOS and Android, and the live version is v1.0 "Season of Snowfall: A Leisurely Winter Day", which began on 11 December.** If you arrived after launch, the fastest way in is to understand three things first: the Luca Arbor, your Neighbors, and the season's limited-time rules. This hub maps the whole game and points you to the specific answer you need.
 

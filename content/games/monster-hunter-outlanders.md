@@ -1,5 +1,5 @@
 ---
-title: "Monster Hunter Outlanders Guides: Adventurers and More"
+title: "Monster Hunter Outlanders Guides & Resources"
 description: "Monster Hunter Outlanders guides for new hunters: adventurer classes and weapons, buddy choices, server rules, device specs and official event notices."
 date: 2026-12-18
 draft: false
@@ -18,7 +18,7 @@ coverAlt: "Monster Hunter Outlanders official screenshot of hunters facing a lar
 imageCredit: "Screenshot via App Store (Level Infinite / Capcom)"
 ---
 
-# Monster Hunter Outlanders Guides: Adventurers, Buddies and Aesoland
+# Monster Hunter Outlanders Guides & Resources
 
 **Monster Hunter Outlanders launched worldwide on 28 October 2026 at 22:00 UTC with all servers opening at once, and it is a Capcom-licensed mobile hunting game developed by TiMi Studio Group.** If you are starting now, the useful first decisions are your Adventurer, your Buddy and your server — the last of which cannot be changed later.
 

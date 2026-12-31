@@ -1,6 +1,6 @@
 ---
-title: "Digimon Alysion Beginner Deck: Rookie Rush Cards"
-description: "Digimon Alysion beginner deck: Rookie Rush cards, 3,640 CP Yellow-Green and 5,320 CP Blue-Green lists, deck codes, Spiral Masquerade and how to play them."
+title: "Digimon Alysion Rookie Rush Deck: Beginner Guide"
+description: "Digimon Alysion Rookie Rush Deck guide: 3,640 CP Yellow-Green and 5,320 CP Blue-Green lists, deck codes, Spiral Masquerade and how to play them."
 date: 2026-12-27
 draft: false
 games: ["Digimon Alysion"]

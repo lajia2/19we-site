@@ -1,6 +1,6 @@
 ---
-title: "Haze, Keres and Raya: Dual Blades Playstyles Compared"
-description: "Compare the three Dual Blades Adventurers in Monster Hunter Outlanders: Haze, Keres and Raya, using official class and skill descriptions, with no ranking."
+title: "Monster Hunter Outlanders Dual Blades Adventurers by Role"
+description: "Monster Hunter Outlanders Dual Blades Adventurers by role: Haze, Keres and Raya compared using official class and skill descriptions, with no ranking."
 date: 2026-12-18
 draft: false
 games: ["Monster Hunter Outlanders"]

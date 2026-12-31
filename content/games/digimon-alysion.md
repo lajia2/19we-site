@@ -1,5 +1,5 @@
 ---
-title: "Digimon Alysion Guides: Rules, Decks & Codes"
+title: "Digimon Alysion Guides & Resources"
 description: "Digimon Alysion guides: BD-05 card list, Season 2 update, official deck rules, starter decks, tier list, reroll advice and deck vs redemption codes."
 date: 2026-12-23
 draft: false
@@ -18,7 +18,7 @@ coverAlt: "Digimon Alysion Confirm Deck screen showing 50/50 main deck and 4/5 D
 imageCredit: "Official screenshot via digimon-alysion.com (Bandai Namco)"
 ---
 
-# Digimon Alysion Guides: Rules, Decks & Codes
+# Digimon Alysion Guides & Resources
 
 **DIGIMON ALYSION launched on 25 November 2026 for iOS and Android**, bringing the Digimon Card Game into a mobile client built around the story of Kanata and "DIGIMON LIBERATOR". Official rules fix every deck at 50 main cards plus 0–5 Digi-Eggs, with a four-copy limit per card number. **Season 02 and [BD-05] BATTLE OF OMNI went live on 23 December 2026** with CHAPTER 06, Room Match options, Recommended Decks and a new Omnimon-themed pack. This hub points to what players actually search for: the new set and season, how to build or choose decks, which archetypes led the December 2026 meta, whether to reroll, and what "codes" mean in this game.
 

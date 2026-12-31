@@ -1,6 +1,6 @@
 ---
-title: "Stylia, Luka or Madelyn? Choosing a Bow Adventurer"
-description: "Compare Stylia, Luka and Madelyn in Monster Hunter Outlanders: Performance Frequency, Thunder Coating and Spores, per official skill text, with no tier list."
+title: "Monster Hunter Outlanders Bow Adventurers and Their Skills"
+description: "Monster Hunter Outlanders Bow Adventurers and their skills: Stylia's Performance Frequency, Luka's Thunder Coating and Madelyn's Spores, per official text."
 date: 2026-12-18
 draft: false
 games: ["Monster Hunter Outlanders"]

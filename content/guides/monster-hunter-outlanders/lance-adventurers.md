@@ -1,6 +1,6 @@
 ---
-title: "Arkaya vs Ouyang Varen: the Two Lance Adventurers"
-description: "Arkaya and Ouyang Varen are the two Lance users in Monster Hunter Outlanders: Resolve and shield versus Impetus and guard, per official text."
+title: "Monster Hunter Outlanders Lance Adventurers: Two Rhythms"
+description: "Monster Hunter Outlanders Lance Adventurers explained: Arkaya builds Resolve for a shielded finisher, Ouyang Varen builds Impetus for guarded thrusts."
 date: 2026-12-18
 draft: false
 games: ["Monster Hunter Outlanders"]
